@@ -1,0 +1,10 @@
+sample,metric,orders,denominator
+random_low_rating_comments,nonreceipt_or_partial,100,200
+random_low_rating_comments,delay,34,200
+random_low_rating_comments,nonreceipt_or_partial_and_delay,25,200
+screened_delivery_reports,whole_order_not_received,90,908
+screened_delivery_reports,partial_missing,353,908
+screened_delivery_reports,scope_unclear,465,908
+screened_delivery_reports,explicit_completion_mention,125,908
+partial_missing,two_or_more_item_rows,318,353
+partial_missing_with_two_or_more_item_rows,one_seller,172,318

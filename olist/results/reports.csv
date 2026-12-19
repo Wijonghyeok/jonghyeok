@@ -1,0 +1,4 @@
+stage,orders,percent_of_previous,definition
+screened_final_delivered,1285,,keyword-screened low-rated final-delivered orders with first review response >=24 hours after recorded delivery
+nonreceipt_or_partial_reports,908,70.66,customer reports confirmed in review text
+recorded_on_time,883,97.25,recorded delivery calendar date on or before estimated calendar date

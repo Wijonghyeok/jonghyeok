@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="266" viewBox="0 0 840 266">
+<title>최근 구매에 무게를 뒀을 때 달라진 적중 수  ·  고객 100명당</title>
+<rect width="840" height="266" fill="#f3f4ee"/>
+<g font-family="Pretendard,Malgun Gothic,Apple SD Gothic Neo,sans-serif" fill="#22241f">
+<text x="28" y="40" font-size="23" text-anchor="start" font-weight="700">최근 구매에 무게를 뒀을 때 달라진 적중 수  ·  고객 100명당</text>
+<text x="28" y="78" font-size="17" text-anchor="start" font-weight="400">이전 주문 수</text>
+<text x="272" y="78" font-size="15" text-anchor="middle" font-weight="700">0</text>
+<text x="724" y="78" font-size="15" text-anchor="end" font-weight="400">+20개</text>
+<path d="M272 85V207" stroke="#828878"/>
+<text x="28" y="108" font-size="18" text-anchor="start" font-weight="700">4~6회</text>
+<rect x="208.7" y="94" width="63.3" height="16" fill="#666b61"/>
+<text x="808" y="108" font-size="18" text-anchor="end" font-weight="700">-2.8개</text>
+<text x="28" y="147" font-size="18" text-anchor="start" font-weight="700">7~15회</text>
+<rect x="272.0" y="133" width="92.7" height="16" fill="#242621"/>
+<text x="808" y="147" font-size="18" text-anchor="end" font-weight="700">+4.1개</text>
+<text x="28" y="186" font-size="18" text-anchor="start" font-weight="700">16회 이상</text>
+<rect x="272.0" y="172" width="427.1" height="16" fill="#242621"/>
+<text x="808" y="186" font-size="18" text-anchor="end" font-weight="700">+18.9개</text>
+<text x="28" y="238" font-size="15" text-anchor="start" font-weight="400">별도 검증 고객 59,163명  ·  고객당 최대 5개 추천  ·  최근 구매 가중 적중 수 − 구매 빈도 기준 적중 수</text>
+</g>
+</svg>

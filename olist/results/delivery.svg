@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="266" viewBox="0 0 840 266">
+<title>어디서 저평점이 자주 나오고, 어디에 더 많이 쌓였을까?</title>
+<rect width="840" height="266" fill="#f3f4ee"/>
+<g font-family="Pretendard,Malgun Gothic,Apple SD Gothic Neo,sans-serif" fill="#22241f">
+<text x="28" y="40" font-size="23" text-anchor="start" font-weight="700">어디서 저평점이 자주 나오고, 어디에 더 많이 쌓였을까?</text>
+<text x="28" y="82" font-size="17" text-anchor="start" font-weight="400">배송 완료일</text>
+<text x="200" y="82" font-size="17" text-anchor="start" font-weight="400">저평점 비율  ·  0~100%</text>
+<text x="520" y="82" font-size="17" text-anchor="start" font-weight="400">저평점 주문 수  ·  0~10,000건</text>
+<text x="28" y="120" font-size="18" text-anchor="start" font-weight="700">예정일 이후</text>
+<rect x="200.0" y="106" width="190.0" height="16" fill="#d9ddd2"/>
+<rect x="200.0" y="106" width="118.6" height="16" fill="#242621"/>
+<text x="478" y="120" font-size="18" text-anchor="end" font-weight="700">62.42%</text>
+<rect x="520.0" y="106" width="190.0" height="16" fill="#d9ddd2"/>
+<rect x="520.0" y="106" width="75.5" height="16" fill="#242621"/>
+<text x="808" y="120" font-size="18" text-anchor="end" font-weight="700">3,975건</text>
+<text x="28" y="174" font-size="18" text-anchor="start" font-weight="700">예정일 이내</text>
+<rect x="200.0" y="160" width="190.0" height="16" fill="#d9ddd2"/>
+<rect x="200.0" y="160" width="17.5" height="16" fill="#242621"/>
+<text x="478" y="174" font-size="18" text-anchor="end" font-weight="700">9.23%</text>
+<rect x="520.0" y="160" width="190.0" height="16" fill="#d9ddd2"/>
+<rect x="520.0" y="160" width="156.6" height="16" fill="#242621"/>
+<text x="808" y="174" font-size="18" text-anchor="end" font-weight="700">8,241건</text>
+<text x="28" y="234" font-size="16" text-anchor="start" font-weight="400">배송 완료 주문 95,635건  ·  주문당 평점 1개  ·  1~2점을 저평점으로 분류</text>
+</g>
+</svg>
