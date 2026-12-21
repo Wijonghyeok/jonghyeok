@@ -5,7 +5,7 @@
 | 프로젝트 | 결과를 보고 내린 판단 | 계산 근거 |
 | --- | --- | --- |
 | [Olist · 배송이 늦은 주문만 살펴보면 어떤 불만을 놓칠까?](olist/) | 미수령·누락을 호소한 908건 중 883건이 예정일 안에 배송 완료로 기록됐습니다. 일부만 받았다는 주문부터 소포별 인도 시각과 화면의 완료 표시를 대조할 것을 제안했습니다. | [분류 집계](olist/results/reports.csv) · [대상 선정](olist/verify.py#L49-L65) · [노트북](olist/analysis.ipynb) |
-| [Instacart · 최근에 산 상품을 먼저 추천하면 누구에게 더 잘 맞을까?](instacart/) | 구매 빈도 기준보다 고객 100명당 적중 수가 이전 주문 16회 이상에서는 18.9개 늘고, 4~6회에서는 2.8개 줄었습니다. 주문 이력별로 두 방식을 따로 시험할 것을 제안했습니다. | [결과표](instacart/results/comparison.csv) · [추천 순위 SQL](instacart/instacart-analysis.py#L49-L70) |
+| [Instacart · 주문 횟수에 따라 추천 기준을 바꿔야 할까?](instacart/) | 75,000명의 주문 15만 건에서 구간별 방식이 전원 85%보다 251개 더 맞혔지만 고객 93.3%의 적중 수는 같았습니다. 이전 주문이 3~15회인 고객에게 28일간 실제 재구매율을 비교하는 실험을 제안했습니다. | [두 주문 비교](instacart/results/policy.csv) · [고객별 차이](instacart/results/customers.csv) · [분석 코드](instacart/instacart-analysis.py) |
 
 [웹 포트폴리오](https://jonghyeok-data-portfolio.jonghyeokwi.chatgpt.site/) · 각 폴더의 README에 데이터 출처, 집계 단위, 실행 방법과 해석의 한계를 정리했습니다.
 

@@ -1,0 +1,16 @@
+removed,pattern,exact_pair,customers,inverse_only_hits,exp80_only_hits,delta
+1,False,False,2016,588,651,63
+1,True,False,1622,241,318,77
+1,True,True,1744,289,453,164
+2,False,False,541,298,329,31
+2,True,False,1182,298,467,169
+2,True,True,675,226,313,87
+3,False,False,125,83,121,38
+3,True,False,519,181,284,103
+3,True,True,241,98,174,76
+4,False,False,23,22,35,13
+4,True,False,192,92,137,45
+4,True,True,85,51,88,37
+5,False,False,3,2,2,0
+5,True,False,43,18,33,15
+5,True,True,31,28,26,-2

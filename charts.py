@@ -24,7 +24,7 @@ def save(path, title, items):
            f'<title>{title}</title>', '<rect width="840" height="266" fill="#f3f4ee"/>',
            '<g font-family="Pretendard,Malgun Gothic,Apple SD Gothic Neo,sans-serif" fill="#22241f">',
            label(28, 40, title, 23, True), *items, '</g>', '</svg>']
-    (ROOT / path).write_text("\n".join(svg) + "\n", encoding="utf-8")
+    (ROOT / path).write_text("\n".join(svg) + "\n", encoding="utf-8", newline="\n" if path.startswith("instacart/") else None)
 
 
 def delivery():
@@ -45,20 +45,17 @@ def delivery():
 
 
 def hits():
-    groups = [r for r in rows("instacart/results/comparison.csv") if r["scope"] == "group"]
-    items = [label(28, 78, "이전 주문 수"), label(272, 78, "0", 15, True, "middle"),
-             label(724, 78, "+20개", 15, False, "end"),
-             '<path d="M272 85V207" stroke="#828878"/>']
-    for i, row in enumerate(groups):
-        y = 94 + i * 39
-        diff = round(float(row["extra_hits_per_100_customers"]), 1)
-        width = abs(diff) * 22.6
-        name = {"4-6": "4~6회", "7-15": "7~15회", "16_plus": "16회 이상"}[row["earlier_orders"]]
-        items += [label(28, y + 14, name, 18, True),
-                  bar(272 - width if diff < 0 else 272, y, width, "#666b61" if diff < 0 else "#242621"),
-                  label(808, y + 14, f"{diff:+.1f}개", 18, True, "end")]
-    items.append(label(28, 238, "별도 검증 고객 59,163명  ·  고객당 최대 5개 추천  ·  최근 구매 가중 적중 수 − 구매 빈도 기준 적중 수", 15))
-    save("instacart/results/hits.svg", "최근 구매에 무게를 뒀을 때 달라진 적중 수  ·  고객 100명당", items)
+    methods = {"inverse": "주문 순서의 역수", "exp80": "전원 80%", "exp85": "전원 85%", "by_history": "주문 횟수별 80%·85%"}
+    data = {v["method"]: v for v in rows("instacart/results/policy.csv")}
+    items = []
+    for i, (key, name) in enumerate(methods.items()):
+        delta = float(data[key]["extra_vs_frequency_per_100_orders"])
+        y = 68 + 38*i
+        items += [label(28, y+14, name, 17, True), bar(234, y, 480, "#d9ddd2"),
+                  bar(234, y, 48*delta, "#89a627" if key == "by_history" else "#242621"),
+                  label(808, y+14, f"{delta:+.2f}개", 18, True, "end")]
+    items.append(label(28, 242, "75,000명의 마지막 두 공개 주문  ·  주문당 최대 5개 추천  ·  막대 범위 0~10개", 16))
+    save("instacart/results/hits.svg", "구매 빈도 기준보다 더 맞힌 상품 수  ·  주문 100건당", items)
 
 
 if __name__ == "__main__":
